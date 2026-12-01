@@ -1,66 +1,84 @@
 <div align="center">
+  <img src="banner.svg" alt="banniere" width="100%"/>
+</div>
 
-<img src="banner.svg" alt="anas404@byte terminal" width="100%"/>
+<h1 align="center">Salut 👋, moi c'est Anas</h1>
 
-<br/>
+---
 
-![Python](https://img.shields.io/badge/Python-0a0f0a?style=for-the-badge&logo=python&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)
-![JavaScript](https://img.shields.io/badge/JavaScript-0a0f0a?style=for-the-badge&logo=javascript&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)
-![HTML5](https://img.shields.io/badge/HTML5-0a0f0a?style=for-the-badge&logo=html5&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)
-![Git](https://img.shields.io/badge/Git-0a0f0a?style=for-the-badge&logo=git&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)
-![Profile views](https://komarev.com/ghpvc/?username=Anas404-byte&style=for-the-badge&color=1f7a1f&labelColor=0a0f0a&label=VISITEURS)
+<div align="center">
+
+### Développeur · IA & Data
+
+`Just code, nig.`  → *404 not found… mais je suis là.*
+
+Je construis des projets en Python et JavaScript, de la reconnaissance de visages à l'optimisation de trajets.
 
 </div>
 
 ---
 
-## `> cat about.md`
+<h2 align="center">🚀 À propos de moi</h2>
 
-```bash
-$ whoami
-Elhady Anas (alias Anas404-byte)
+<table>
+<tr>
+<td width="62%" valign="top">
 
-$ echo $PASSIONS
-IA · Vision par ordinateur · Voix · Algorithmique · Data
+**Anas**, ici — passionné de programmation, d'IA et de data.
 
-$ echo $STATUS
-En train de compiler le futur... et de corriger des bugs 404 🐛
+J'aime construire des projets concrets en **Python** et **JavaScript** et comprendre comment les choses fonctionnent vraiment.
 
-$ git log --oneline -1
-feat: toujours en train d'apprendre quelque chose de nouveau
-```
+Actuellement, j'explore la **vision par ordinateur**, le **traitement de la voix** et les **algorithmes d'optimisation**, tout en consolidant mes bases en **structures de données & algorithmes**.
 
-## `> ls projets/`
+Mon objectif : écrire du code propre, créer des projets utiles, et progresser chaque jour.
 
-| 📁 Projet | 🧰 Techno | 📝 Description |
-|:--|:--:|:--|
-| [**la-Face**](https://github.com/Anas404-byte/la-Face) | `Python` | Traitement / reconnaissance de visages |
-| [**moteur_recharche_film**](https://github.com/Anas404-byte/moteur_recharche_film) | `Python` | Moteur de recherche de films |
-| [**Chemin-opti**](https://github.com/Anas404-byte/Chemin-opti) | `JavaScript` | Optimisation de chemins / trajets |
-| [**fausse_voix**](https://github.com/Anas404-byte/fausse_voix) | `Python` | Expérimentations voix & audio |
-| [**Anas404-byte.github.io**](https://github.com/Anas404-byte/Anas404-byte.github.io) | `HTML` | Mon portfolio |
+</td>
+<td width="38%" align="center">
+<img src="about.svg" alt="planete" width="260"/>
+</td>
+</tr>
+</table>
 
-## `> ./stats --live`
+---
+
+<h2 align="center">🤝 Me contacter</h2>
 
 <div align="center">
 
-<a href="https://github.com/Anas404-byte"><img height="170" src="https://github-readme-stats.vercel.app/api?username=Anas404-byte&show_icons=true&hide_border=false&bg_color=0a0f0a&title_color=00ff41&text_color=9dffb0&icon_color=00ff41&border_color=1f7a1f&ring_color=39ff14" alt="GitHub stats"/></a>
-<a href="https://github.com/Anas404-byte"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anas404-byte&layout=compact&hide_border=false&bg_color=0a0f0a&title_color=00ff41&text_color=9dffb0&border_color=1f7a1f" alt="Top langages"/></a>
+<a href="https://github.com/Anas404-byte"><img src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/ton-profil"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn"/></a>
+<a href="mailto:ton.email@exemple.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Mail"/></a>
 
 </div>
 
-## `> ./contact --me`
+---
+
+<h2 align="center">💻 Stack technique</h2>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-anas404--byte.github.io-0a0f0a?style=for-the-badge&logo=githubpages&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)](https://anas404-byte.github.io)
-<!-- Décommente et complète :
-[![Email](https://img.shields.io/badge/EMAIL-me%40exemple.com-0a0f0a?style=for-the-badge&logo=gmail&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)](mailto:ton.email@exemple.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-profil-0a0f0a?style=for-the-badge&logo=linkedin&logoColor=00ff41&labelColor=0a0f0a&color=1f7a1f)](https://www.linkedin.com/in/ton-profil)
--->
-
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,linux&theme=dark" alt="stack"/>
 <br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,numpy,pandas,jupyter&theme=dark" alt="ia"/>
 
-<img src="404.svg" alt="404 page not found but I'm here" width="100%"/>
+</div>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=Anas404-byte&theme=dark&hide_border=true&background=161B22&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="streak"/>
+
+</div>
+
+---
+
+<h2 align="center">📈 Graphique d'activité</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anas404-byte&theme=github-dark&hide_border=true&bg_color=161B22&color=58A6FF&line=58A6FF&point=FFFFFF" alt="activité" width="100%"/>
 
 </div>
