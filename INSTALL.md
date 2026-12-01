@@ -1,9 +1,18 @@
-# Installation (2 min)
+# Installation (fichiers à plat, sans dossier)
 
-1. Sur GitHub, crée un dépôt **public** nommé exactement `Anas404-byte` (comme ton pseudo), avec « Add a README ».
-2. Copie dans ce dépôt le contenu du dossier : `README.md`, `assets/`, `.github/`.
-3. Onglet **Settings → Actions → General → Workflow permissions** : coche *Read and write permissions*.
-4. Onglet **Actions → Generate Snake → Run workflow** (1ère génération du serpent, ~1 min).
-5. Retourne sur ton profil : tout est en place.
+Dans ton dépôt `Anas404-byte` (public, même nom que ton pseudo), mets ces 3 fichiers **à la racine** :
+- `README.md`
+- `banner.svg`
+- `404.svg`
 
-Astuce : l'image du serpent n'apparaît qu'après la 1ère exécution du workflow (elle est stockée sur la branche `output`).
+(Upload via « Add file → Upload files », glisse-les tous les trois.)
+
+## Bonus optionnel : le serpent des contributions
+1. « Add file → Create new file », et dans le nom tape `.github/workflows/snake.yml` (les `/` créent les dossiers tout seuls).
+2. Colle le contenu de `snake.yml`, puis commit.
+3. Settings → Actions → General → Workflow permissions : *Read and write permissions*.
+4. Actions → Generate Snake → Run workflow. Une fois fini, ajoute dans `README.md` :
+
+```
+<div align="center"><img src="https://raw.githubusercontent.com/Anas404-byte/Anas404-byte/output/github-snake.svg" alt="snake" width="100%"/></div>
+```

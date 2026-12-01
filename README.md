@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="anas404@byte terminal" width="100%"/>
+<img src="banner.svg" alt="anas404@byte terminal" width="100%"/>
 
 <br/>
 
@@ -49,14 +49,6 @@ feat: toujours en train d'apprendre quelque chose de nouveau
 
 </div>
 
-## `> ./snake --eat-contributions`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Anas404-byte/Anas404-byte/output/github-snake.svg" alt="Snake mangeant mes contributions" width="100%"/>
-
-</div>
-
 ## `> ./contact --me`
 
 <div align="center">
@@ -69,6 +61,6 @@ feat: toujours en train d'apprendre quelque chose de nouveau
 
 <br/>
 
-<img src="assets/404.svg" alt="404 page not found but I'm here" width="100%"/>
+<img src="404.svg" alt="404 page not found but I'm here" width="100%"/>
 
 </div>
